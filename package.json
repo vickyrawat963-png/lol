@@ -1,0 +1,14 @@
+{
+  "name": "pakdramas-youtube-addon",
+  "version": "1.0.0",
+  "description": "Unofficial Stremio add-on that lists Pakistani drama episodes from HUM TV, ARY Digital & Har Pal Geo YouTube channels.",
+  "type": "module",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "node api/index.js"
+  },
+  "dependencies": {
+    "rss-parser": "^3.13.0",
+    "stremio-addon-sdk": "^1.7.6"
+  }
+}
